@@ -192,7 +192,7 @@ describe('GameView', () => {
 
     const readFallY = () => {
       const style = wrapper.find('.falling-word').attributes('style') ?? ''
-      const matched = style.match(/translate3d\(0,\s*([\d.]+)px/)
+      const matched = style.match(/translate3d\(0(?:px)?,\s*([\d.]+)px/)
       return matched ? Number(matched[1]) : NaN
     }
 
